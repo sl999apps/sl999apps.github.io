@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://sl999apps.github.io/sitemap_index.xml
